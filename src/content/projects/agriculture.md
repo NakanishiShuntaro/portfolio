@@ -33,11 +33,6 @@ Tellmee helps growers understand what to do next without having to analyze senso
 
 As a software engineering intern at **SERAKU Co., Ltd.** (April 2025 – March 2026), I developed backend APIs and data pipelines in Python connecting real-time agricultural sensor telemetry with Tellmee, supporting commercial integration into **Midori Cloud**.
 
-<div class="btn-row">
-  <a class="btn" href="https://mitou-fukuoka.org/works/solve-tellmee/" target="_blank" rel="noopener noreferrer">Project</a>
-  <a class="btn" href="https://mitou-fukuoka.org/2025/02/10/2024-250201-seikahokokukai/" target="_blank" rel="noopener noreferrer">Certification</a>
-</div>
-
 ### Research slides
 
 <div class="btn-row">
@@ -46,7 +41,7 @@ As a software engineering intern at **SERAKU Co., Ltd.** (April 2025 – March 2
 
 ### Fukuoka Mitou demo day
 
-The 2024 program's final presentation event took place on **February 1, 2025**, at Kyushu University's Nishijin Plaza. Tellmee received “Yoka Creator” certification in the Solve course.
+The 2024 program's final presentation event took place on **February 1, 2025**, at Kyushu University's Nishijin Plaza.
 
 <figure class="project-figure">
   <img src="/portfolio/assets/img/mitou-demo-day.jpg" alt="Group photograph of participants in the 2024 Fukuoka Mitou final presentation event" loading="lazy" />

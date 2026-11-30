@@ -13,7 +13,7 @@ affiliation: PLANET-Q (Kyushu University Space Development Club) · Avionics Tea
   <figcaption>Felix Stella at the Noshiro launch experiment, August 2025. Photo: <a href="https://planet-q.jimdofree.com/" target="_blank" rel="noopener noreferrer">PLANET-Q</a>.</figcaption>
 </figure>
 
-## Rocket avionics
+## Avionics development
 
 As an avionics team member of **PLANET-Q** (contributing to the development of five hybrid rockets), I consolidated three microcontrollers into one, designed the club's first distributed **CAN bus network**, and modularized flight software to enable parallel device development and shorten integration across subsequent launches.
 
@@ -24,7 +24,7 @@ I led the avionics team developing the oxidizer flow-regulation valve control sy
 PLANET-Q's official report records a **3,431 m** peak altitude for **Felix Stella** at the August 22, 2025 Noshiro launch experiment. I built and operated flight telemetry verifying barometric separation triggers and providing splashdown GPS coordinates to the recovery team.
 
 <div class="btn-row">
-  <a class="btn" href="https://planet-q.jimdofree.com/" target="_blank" rel="noopener noreferrer">Launch report</a>
+  <a class="btn" href="https://planet-q.jimdofree.com/#cc-m-14331394089" target="_blank" rel="noopener noreferrer">Launch report</a>
 </div>
 
 ### Team recognition
@@ -37,6 +37,5 @@ As a member of PLANET-Q, I received the **Autodesk Award** and **Mitsubishi Heav
 </figure>
 
 <div class="btn-row">
-  <a class="btn" href="https://planet-q.jimdofree.com/" target="_blank" rel="noopener noreferrer">PLANET-Q</a>
   <a class="btn" href="https://www.youtube.com/watch?v=oie49Va7zNE" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
 </div>
