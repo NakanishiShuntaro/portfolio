@@ -24,7 +24,7 @@ export const PUBLICATIONS: Publication[] = [
     type: 'Oral presentation',
     preview: '/assets/img/tbnn-profiles.png',
     links: [
-      { label: 'Conference', href: 'https://branch.jsass.or.jp/west/?p=1919' },
+      { label: 'Conference program (PDF)', href: 'https://branch.jsass.or.jp/west/wp-content/uploads/sites/26/2026/11/80367a17f276a354e8fef19672057ef0.pdf' },
       { label: 'Slides (PDF)', href: '/assets/slides/tbnn-les/research_slides.pdf', isLocal: true },
     ],
     selected: true,

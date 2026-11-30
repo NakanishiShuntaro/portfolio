@@ -36,5 +36,5 @@ Using a physical-role grouping analysis of the basis tensors, dominant groups ma
 
 <div class="btn-row">
   <a class="btn btn-primary" href="/portfolio/assets/slides/tbnn-les/research_slides.pdf" target="_blank" rel="noopener noreferrer">Research Slides (PDF)</a>
-  <a class="btn" href="https://branch.jsass.or.jp/west/?p=1919" target="_blank" rel="noopener noreferrer">Conference</a>
+  <a class="btn" href="https://branch.jsass.or.jp/west/wp-content/uploads/sites/26/2026/11/80367a17f276a354e8fef19672057ef0.pdf" target="_blank" rel="noopener noreferrer">Conference program (PDF)</a>
 </div>
