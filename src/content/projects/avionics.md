@@ -32,11 +32,11 @@ PLANET-Q's official report records a **3,431 m** peak altitude for **Felix Stell
 As a member of PLANET-Q, I received the **Autodesk Award** and **Mitsubishi Heavy Industries Award** (2023, 2024), and the **Photron Award** (2024), for hybrid rocket development at the Noshiro Space Event.
 
 <figure class="project-figure">
-  <img src="/portfolio/assets/img/planetq-autodesk-award.jpg" alt="PLANET-Q members with the Autodesk award certificate and prizes" loading="lazy" />
-  <figcaption>PLANET-Q's 2023 Autodesk Award. Photo: <a href="https://planet-q.jimdofree.com/" target="_blank" rel="noopener noreferrer">PLANET-Q</a>.</figcaption>
+  <iframe src="https://www.youtube-nocookie.com/embed/oie49Va7zNE" title="PLANET-Q HOM-900 static firing test at Noshiro, 2024" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  <figcaption>PLANET-Q's HOM-900 static firing test at Noshiro in 2024.</figcaption>
 </figure>
 
 <div class="btn-row">
   <a class="btn" href="https://planet-q.jimdofree.com/" target="_blank" rel="noopener noreferrer">PLANET-Q</a>
-  <a class="btn" href="https://www.youtube.com/watch?v=oie49Va7zNE" target="_blank" rel="noopener noreferrer">Static firing video</a>
+  <a class="btn" href="https://www.youtube.com/watch?v=oie49Va7zNE" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
 </div>
