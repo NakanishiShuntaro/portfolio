@@ -13,15 +13,10 @@ const selectedPubs = PUBLICATIONS.filter((p) => p.selected);
 
 const projectLinks: Record<string, { label: string; href: string; external?: boolean }[]> = {
   turbulence: [
-    { label: 'Project page', href: '/projects/turbulence/' },
     { label: 'Slides (PDF)', href: '/assets/slides/tbnn-les/research_slides.pdf', external: true },
   ],
   agriculture: [
-    { label: 'Project page', href: '/projects/agriculture/' },
     { label: 'Slides (PDF)', href: '/assets/slides/tellmee/research_slides.pdf', external: true },
-  ],
-  avionics: [
-    { label: 'Project page', href: '/projects/avionics/' },
   ],
 };
 ---
@@ -99,9 +94,7 @@ const projectLinks: Record<string, { label: string; href: string; external?: boo
       {
         projects.map((project) => {
           const isPlot = project.id === 'turbulence';
-          const links = projectLinks[project.id] ?? [
-            { label: 'Project page', href: `/projects/${project.id}/` },
-          ];
+          const links = projectLinks[project.id];
           return (
             <article class="entry-row">
               <a class="entry-thumb-link" href={withBase(`/projects/${project.id}/`)}>
@@ -134,18 +127,20 @@ const projectLinks: Record<string, { label: string; href: string; external?: boo
                   {project.data.period} · {project.data.affiliation}
                 </p>
                 <p class="entry-desc">{project.data.description}</p>
-                <div class="action-row">
-                  {links.map((link) => (
-                    <a
-                      class="action-btn"
-                      href={withBase(link.href)}
-                      target={link.external ? '_blank' : undefined}
-                      rel={link.external ? 'noopener noreferrer' : undefined}
-                    >
-                      {link.label}
-                    </a>
-                  ))}
-                </div>
+                {links && (
+                  <div class="action-row">
+                    {links.map((link) => (
+                      <a
+                        class="action-btn"
+                        href={withBase(link.href)}
+                        target={link.external ? '_blank' : undefined}
+                        rel={link.external ? 'noopener noreferrer' : undefined}
+                      >
+                        {link.label}
+                      </a>
+                    ))}
+                  </div>
+                )}
               </div>
             </article>
           );
