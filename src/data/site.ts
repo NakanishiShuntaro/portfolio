@@ -9,7 +9,6 @@ export const SITE = {
   cvPdfPath: '/assets/pdf/Shuntaro_Nakanishi_CV.pdf',
   social: [
     { label: 'Email', href: 'mailto:nakanishi.shuntaro.638@s.kyushu-u.ac.jp', icon: 'email' },
-    { label: 'GitHub', href: 'https://github.com/NakanishiShuntaro', icon: 'github' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/shuntaro-nakanishi-a44b55361', icon: 'linkedin' },
     { label: 'X', href: 'https://x.com/nakanishiS10651', icon: 'x' },
   ] as const,
