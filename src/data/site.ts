@@ -10,7 +10,6 @@ export const SITE = {
   social: [
     { label: 'Email', href: 'mailto:nakanishi.shuntaro.638@s.kyushu-u.ac.jp', icon: 'email' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/shuntaro-nakanishi-a44b55361', icon: 'linkedin' },
-    { label: 'X', href: 'https://x.com/nakanishiS10651', icon: 'x' },
   ] as const,
   nav: [
     { label: 'About', path: '/' },
