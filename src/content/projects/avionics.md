@@ -24,7 +24,7 @@ I led the avionics team developing the oxidizer flow-regulation valve control sy
 PLANET-Q's official report records a **3,431 m** peak altitude for **Felix Stella** at the August 22, 2025 Noshiro launch experiment. I built and operated flight telemetry verifying barometric separation triggers and providing splashdown GPS coordinates to the recovery team.
 
 <div class="btn-row">
-  <a class="btn" href="https://planet-q.jimdofree.com/#cc-m-14331394089" target="_blank" rel="noopener noreferrer">Launch report</a>
+  <a class="btn" href="https://planet-q.jimdofree.com/#cc-m-14331394089" target="_blank" rel="noopener noreferrer">Launch report (Japanese)</a>
 </div>
 
 ### Team recognition
