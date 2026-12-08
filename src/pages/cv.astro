@@ -1,16 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE, withBase } from '../data/site';
 import cv from '../data/cv.json';
 ---
 
 <BaseLayout title="CV" description="Curriculum Vitae of Shuntaro Nakanishi.">
   <h1 class="sr-only">Curriculum Vitae</h1>
-  <div class="cv-header">
-    <a class="action-btn action-btn-primary" href={withBase(SITE.cvPdfPath)} target="_blank" rel="noopener noreferrer">
-      Download PDF →
-    </a>
-  </div>
 
   <section class="cv-section">
     <h2>Education</h2>

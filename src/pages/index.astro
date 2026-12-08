@@ -38,11 +38,10 @@ const selectedPubs = PUBLICATIONS.filter((p) => p.selected);
       </div>
 
       <div class="link-bar" aria-label="Links">
-        <a href={withBase(SITE.cvPdfPath)} target="_blank" rel="noopener noreferrer">CV (PDF)</a>
         {
-          SITE.social.map((s) => (
+          SITE.social.map((s, index) => (
             <>
-              <span class="link-sep" aria-hidden="true">/</span>
+              {index > 0 && <span class="link-sep" aria-hidden="true">/</span>}
               <a
                 href={s.href}
                 target={s.href.startsWith('http') ? '_blank' : undefined}

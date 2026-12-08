@@ -537,16 +537,6 @@ main > section:first-of-type > h2 {
   text-decoration: none;
 }
 
-.action-btn-primary {
-  border-color: var(--accent);
-  color: var(--accent);
-}
-
-.action-btn-primary:hover {
-  background: var(--accent);
-  color: var(--bg);
-}
-
 /* Section header with right link */
 .section-head {
   display: flex;
@@ -679,12 +669,6 @@ main > section:first-of-type > h2 {
 }
 
 /* CV page (paper-like flat layout) */
-.cv-header {
-  display: flex;
-  justify-content: flex-end;
-  margin-bottom: 0.75rem;
-}
-
 .cv-section {
   margin-bottom: 2.35rem;
 }

@@ -6,7 +6,6 @@ export const SITE = {
   location: 'Fukuoka, Japan',
   email: 'nakanishi.shuntaro.638@s.kyushu-u.ac.jp',
   ogImage: 'https://nakanishishuntaro.github.io/portfolio/assets/img/hero-rocket.jpg',
-  cvPdfPath: '/assets/pdf/Shuntaro_Nakanishi_CV.pdf',
   social: [
     { label: 'Email', href: 'mailto:nakanishi.shuntaro.638@s.kyushu-u.ac.jp', icon: 'email' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/shuntaro-nakanishi-a44b55361', icon: 'linkedin' },
